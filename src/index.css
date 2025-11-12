@@ -34,6 +34,33 @@ html { scroll-behavior: smooth; }
 
 
 
+/* Hide scrollbar in all browsers and remove that thin bottom line */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.hide-scrollbar::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.hide-scrollbar::-webkit-scrollbar-thumb {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Prevent bottom line caused by overflow area */
+.no-scrollbar {
+  overflow-y: hidden !important;
+  border-bottom: none !important;
+  background-clip: padding-box !important;
+}
+
+
 
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
