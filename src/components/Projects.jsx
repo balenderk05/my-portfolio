@@ -36,7 +36,10 @@ export default function Projects() {
   const toggleExpand = (i) => setExpandedIndex(expandedIndex === i ? null : i);
 
   return (
-    <section className="relative w-full mt-12 px-4 sm:px-6 lg:px-12">
+    <section
+      id="projects"
+      className="relative w-full mt-12 px-4 sm:px-6 lg:px-12"
+    >
       <h2 className="text-2xl md:text-3xl font-bold text-indigo-600 dark:text-indigo-400 mb-6 text-center">
         Projects
       </h2>

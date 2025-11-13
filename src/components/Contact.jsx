@@ -214,7 +214,7 @@ export default function Contact() {
               <Linkedin /> LinkedIn
             </a>
             <a
-              href="https://github.com/balender"
+              href="https://github.com/balenderk05"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 hover:underline"
@@ -222,7 +222,7 @@ export default function Contact() {
               <Github /> GitHub
             </a>
             <a
-              href="https://balenderportfolio.vercel.app"
+              href="https://balenderk05.vercel.app"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 hover:underline"
@@ -230,8 +230,6 @@ export default function Contact() {
               <Globe /> Portfolio
             </a>
           </div>
-
-          
         </motion.div>
       </div>
     </section>
